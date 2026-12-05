@@ -1,0 +1,61 @@
+{
+  "replaySHA256": "3f03d9601b2e64fbb0ba0de00f1422f9ed7107be0f7c57ee71baadf58e142269",
+  "sources": [
+    {
+      "pr": 23,
+      "gitCommit": "38b988e97f1dfa13586bce672f9f666bc01495b6",
+      "path": "research/artifacts/cubic-reader-packing-obstruction.json",
+      "bundleSHA256": "85b3c2ad56893e48b93cf8960bc73f7160acd4b0ee2f1ffe647236004d304914",
+      "sourceSHA256": "7dba7d86cf97826d0cdabbf1cfc01bcbe878d145501ee31c0510337b1a57b710",
+      "selected": "PackingAnswer.result",
+      "canonicalArtifact": true
+    },
+    {
+      "pr": 24,
+      "gitCommit": "38b988e97f1dfa13586bce672f9f666bc01495b6",
+      "path": "research/artifacts/optimal-sixteen-channel-packing.json",
+      "bundleSHA256": "5a31c8191183879f3595f8349350fb467c6f7c6f8ee6a4b03e62c45007392258",
+      "sourceSHA256": "745208ea51031fffadd84661ac4ecdcaca085b2a19b2e4359df9a967cb97c169",
+      "selected": "ExactPacking.result",
+      "canonicalArtifact": true
+    },
+    {
+      "pr": 34,
+      "gitCommit": "38b988e97f1dfa13586bce672f9f666bc01495b6",
+      "path": "research/artifacts/linked-polynomial-packing-width-family.json",
+      "bundleSHA256": "0cfb0ec2541b1d08cf4d9a01dca19b89f7eb7e55afd4e9173cacdcb47d19bd50",
+      "sourceSHA256": "6022acb28b91069b6575f7eb1151cfe9dd7a83c0e0e1dc493e041a784326d7ca",
+      "selected": "LinkedRange.result",
+      "canonicalArtifact": true
+    },
+    {
+      "pr": 49,
+      "gitCommit": "38b988e97f1dfa13586bce672f9f666bc01495b6",
+      "path": "research/artifacts/unrestricted-binary-packing-rate.json",
+      "bundleSHA256": "ec0f60edec414399a69382d5350dbfee78613360c1e659c9354c1da8becc1da1",
+      "sourceSHA256": "2c431dc6319832be98bb59946f4db9c770e5858a71fd736151497d8fe89e4ca0",
+      "selected": "WidthLadder.rate",
+      "canonicalArtifact": true
+    },
+    {
+      "pr": 93,
+      "gitCommit": "38b988e97f1dfa13586bce672f9f666bc01495b6",
+      "path": "research/artifacts/binary-field-packing-odd-degree-obstruction.json",
+      "bundleSHA256": "b8be82b2c874352f514578e03c52ec7bc2234bd5538b94117ead6090604a537c",
+      "sourceSHA256": "fd077498253d5756e7fb5f749c4c07464d62cb6d116725a339fd7118f9e23873",
+      "selected": "FieldPacking.result",
+      "canonicalArtifact": true
+    },
+    {
+      "pr": 102,
+      "gitCommit": "b0b8ab5f0a4dcd381e2453a77ee8b115afef8ce1",
+      "path": "research/artifacts/mixed-place-reader-bound.json",
+      "bundleSHA256": "8bdf1a1e9c53bbd56bc9eed46c68a6d4213457f5cda54fa42a13de9273cf1c65",
+      "sourceSHA256": "c659c4725ad0448ca2f4f5eb91895c492be7c391dc1a272a85be3205cf147163",
+      "selected": "MixedWidth.width",
+      "canonicalArtifact": false
+    }
+  ],
+  "allDeclaredDependenciesIncluded": true,
+  "scope": "Source inclusion and direct Mathlib imports only. #102 is its archived formal draft, not its credited note. This does not check WordCover or confer hosted verification."
+}
